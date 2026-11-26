@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Dark Palette: Editorial Graphite & Teal -->
+    <color name="md_theme_primary">#78F1DE</color>
+    <color name="md_theme_onPrimary">#003735</color>
+    <color name="md_theme_primaryContainer">#00504E</color>
+    <color name="md_theme_onPrimaryContainer">#B9ECE9</color>
+
+    <color name="md_theme_secondary">#ABC7D5</color>
+    <color name="md_theme_onSecondary">#12303D</color>
+    <color name="md_theme_secondaryContainer">#2A4654</color>
+    <color name="md_theme_onSecondaryContainer">#C7E2F0</color>
+
+    <color name="md_theme_tertiary">#F4B860</color>
+    <color name="md_theme_onTertiary">#482900</color>
+    <color name="md_theme_tertiaryContainer">#673D00</color>
+    <color name="md_theme_onTertiaryContainer">#FFDEAD</color>
+
+    <color name="md_theme_error">#FFB4AB</color>
+    <color name="md_theme_onError">#690005</color>
+    <color name="md_theme_errorContainer">#93000A</color>
+    <color name="md_theme_onErrorContainer">#FFDAD6</color>
+
+    <color name="md_theme_background">#0B1529</color>
+    <color name="md_theme_onBackground">#E0E6E4</color>
+    <color name="md_theme_surface">#0B1529</color>
+    <color name="md_theme_onSurface">#E0E6E4</color>
+    <color name="md_theme_surfaceVariant">#344761</color>
+    <color name="md_theme_onSurfaceVariant">#C1CDDD</color>
+    <color name="md_theme_surfaceContainerLowest">#102039</color>
+    <color name="md_theme_surfaceContainerLow">#132239</color>
+    <color name="md_theme_surfaceContainer">#192B44</color>
+    <color name="md_theme_surfaceContainerHigh">#20334E</color>
+    <color name="md_theme_outline">#899391</color>
+    <color name="md_theme_outlineVariant">#344761</color>
+
+    <!-- Semantic Priority & Status Tokens (Dark) -->
+    <color name="priority_urgent">#FF8A80</color>
+    <color name="priority_urgent_container">#4E1515</color>
+    <color name="priority_high">#FFB07C</color>
+    <color name="priority_high_container">#4B250C</color>
+    <color name="priority_medium">#82C0F4</color>
+    <color name="priority_medium_container">#10304B</color>
+    <color name="priority_low">#81C79C</color>
+    <color name="priority_low_container">#163926</color>
+
+    <color name="status_completed">#81C784</color>
+    <color name="status_overdue">#FFB4AB</color>
+</resources>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:padding="16dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/date_picker_year" />
+        <NumberPicker android:id="@+id/jalali_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/date_picker_year" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1.4" android:orientation="vertical" android:gravity="center">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/date_picker_month" />
+        <NumberPicker android:id="@+id/jalali_month" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/date_picker_month" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/date_picker_day" />
+        <NumberPicker android:id="@+id/jalali_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@string/date_picker_day" />
+    </LinearLayout>
+</LinearLayout>

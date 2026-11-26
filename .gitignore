@@ -1,0 +1,43 @@
+*.iml
+.gradle
+.kotlin
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+.env
+debug.keystore
+
+# Keep signing keys and credentials out of version control
+*.jks
+*.keystore
+keystore.properties
+
+# Additional Android build outputs and IDE/OS metadata
+**/build/
+.idea/
+*.apk
+*.aab
+*.class
+*.swp
+*.swo
+*~
+Thumbs.db
+
+# Environment variants and additional private keys
+.env.*
+*.p12
+*.pfx
+*.pem
+*.key
+signing.properties
+secrets.properties

@@ -1,0 +1,241 @@
+<resources>
+    <string name="app_name">ROVELIA</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">امروز</string>
+    <string name="nav_tasks">وظایف</string>
+    <string name="nav_calendar">تقویم</string>
+    <string name="nav_statistics">آمار</string>
+    <string name="nav_settings">تنظیمات</string>
+    <string name="cd_bottom_navigation">ناوبری اصلی</string>
+    <string name="cd_fab_create_task">ایجاد وظیفه جدید</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_morning">صبح بخیر</string>
+    <string name="greeting_afternoon">ظهر بخیر</string>
+    <string name="greeting_evening">عصر بخیر</string>
+    <string name="dashboard_subtitle">برنامه‌ریزی، اولویت‌بندی و پیگیری هوشمند وظایف روزانه به‌صورت کاملاً آفلاین.</string>
+    <string name="dashboard_progress_label">نرخ تکمیل</string>
+    <string name="dashboard_metric_total">کل وظایف</string>
+    <string name="dashboard_metric_completed">انجام‌شده</string>
+    <string name="dashboard_metric_pending">در انتظار</string>
+    <string name="dashboard_metric_overdue">معوقه</string>
+    <string name="dashboard_section_today">وظایف امروز</string>
+    <string name="dashboard_section_upcoming">مهلت‌های پیش‌رو</string>
+    <string name="dashboard_section_high_priority">وظایف فوری و مهم</string>
+    <string name="dashboard_empty_title">هنوز وظیفه‌ای ثبت نشده است</string>
+    <string name="dashboard_empty_subtitle">برای افزودن اولین وظیفه، تعیین مهلت انجام یا تنظیم یادآور روی دکمه + بزنید.</string>
+    <string name="dashboard_view_all">مشاهده همه</string>
+
+    <!-- Priorities -->
+    <string name="priority_low">کم</string>
+    <string name="priority_medium">متوسط</string>
+    <string name="priority_high">بالا</string>
+    <string name="priority_urgent">فوری</string>
+    <string name="priority_all">همه اولویت‌ها</string>
+
+    <!-- Statuses -->
+    <string name="status_pending">در انتظار</string>
+    <string name="status_in_progress">در حال انجام</string>
+    <string name="status_completed">انجام‌شده</string>
+    <string name="status_overdue">معوقه</string>
+    <string name="status_all">همه وضعیت‌ها</string>
+    <string name="status_due_today">موعد امروز</string>
+
+    <!-- Built-in Categories -->
+    <string name="cat_personal">شخصی</string>
+    <string name="cat_education">تحصیلی</string>
+    <string name="cat_work">کاری</string>
+    <string name="cat_health">سلامت</string>
+    <string name="cat_shopping">خرید</string>
+    <string name="cat_other">سایر</string>
+    <string name="cat_all">همه دسته‌بندی‌ها</string>
+
+    <!-- Tasks Discovery, Filtering & Sorting -->
+    <string name="tasks_screen_title">مدیریت وظایف</string>
+    <string name="tasks_search_hint">جستجوی عنوان، توضیحات یا #برچسب…</string>
+    <string name="tasks_clear_filters">پاک‌سازی فیلترها</string>
+    <string name="tasks_sort_label">مرتب‌سازی</string>
+    <string name="sort_priority">اولویت (بیشترین به کمترین)</string>
+    <string name="sort_due_date">مهلت انجام (نزدیک‌ترین)</string>
+    <string name="sort_created_date">تاریخ ایجاد (جدیدترین)</string>
+    <string name="sort_alphabetical">حروف الفبا</string>
+    <string name="tasks_empty_filtered_title">وظیفه‌ای یافت نشد</string>
+    <string name="tasks_empty_filtered_subtitle">عبارت جستجو را تغییر دهید یا فیلترهای فعال را پاک کنید.</string>
+    <string name="task_completed_snackbar">وظیفه به‌عنوان انجام‌شده علامت‌گذاری شد</string>
+    <string name="task_reopened_snackbar">وظیفه به حالت فعال بازگردانده شد</string>
+    <string name="task_deleted_snackbar">وظیفه حذف شد</string>
+    <string name="task_saved_snackbar">وظیفه با موفقیت ذخیره شد</string>
+    <string name="action_undo">بازگردانی</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_confirm">تأیید</string>
+    <string name="action_close">بستن</string>
+
+    <!-- Delete Task Confirmation -->
+    <string name="dialog_delete_task_title">حذف وظیفه؟</string>
+    <string name="dialog_delete_task_message">آیا از حذف دائمی «%1$s» اطمینان دارید؟ تمام یادآورهای زمان‌بندی‌شده برای این وظیفه نیز لغو خواهند شد.</string>
+
+    <!-- Task Editor Dialog -->
+    <string name="editor_title_create">وظیفه جدید</string>
+    <string name="editor_title_edit">ویرایش وظیفه</string>
+    <string name="editor_field_title">عنوان وظیفه *</string>
+    <string name="editor_field_description">توضیحات تکمیلی (اختیاری)</string>
+    <string name="editor_field_category">دسته‌بندی</string>
+    <string name="editor_field_priority">اولویت</string>
+    <string name="editor_field_status">وضعیت</string>
+    <string name="editor_field_tags">برچسب‌ها (با ویرگول جدا کنید، مثلاً امتحان، پروژه)</string>
+    <string name="editor_deadline_section">مهلت انجام و زمان‌بندی</string>
+    <string name="date_picker_year">سال</string>
+    <string name="date_picker_month">ماه</string>
+    <string name="date_picker_day">روز</string>
+    <string name="editor_pick_date">انتخاب تاریخ</string>
+    <string name="editor_pick_time">انتخاب ساعت</string>
+    <string name="editor_clear_deadline">حذف مهلت</string>
+    <string name="editor_all_day_label">وظیفه تمام‌روز (بدون ساعت مشخص)</string>
+    <string name="editor_no_deadline_set">بدون مهلت زمانی</string>
+    <string name="editor_reminder_enable">فعال‌سازی اعلان یادآور</string>
+    <string name="editor_reminder_offset_label">زمان یادآوری</string>
+    <string name="reminder_at_deadline">دقیقاً در زمان مهلت</string>
+    <string name="reminder_15_min">۱۵ دقیقه قبل</string>
+    <string name="reminder_1_hour">۱ ساعت قبل</string>
+    <string name="reminder_1_day">۱ روز قبل</string>
+
+    <!-- Validation Errors -->
+    <string name="error_empty_title">لطفاً عنوان وظیفه را وارد کنید.</string>
+    <string name="error_title_too_long">عنوان وظیفه نمی‌تواند بیشتر از ۱۵۰ نویسه باشد.</string>
+    <string name="error_desc_too_long">توضیحات نمی‌تواند بیشتر از ۴۰۰۰ نویسه باشد.</string>
+    <string name="error_invalid_deadline">لطفاً تاریخ و ساعت معتبری برای مهلت انتخاب کنید.</string>
+    <string name="error_reminder_needs_deadline">لطفاً پیش از فعال‌سازی یادآور، تاریخ مهلت انجام را مشخص کنید.</string>
+    <string name="error_empty_category">لطفاً نام دسته‌بندی را وارد کنید.</string>
+    <string name="error_category_too_long">نام دسته‌بندی نمی‌تواند بیشتر از ۵۰ نویسه باشد.</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_screen_title">تقویم و برنامه‌ریزی</string>
+    <string name="calendar_prev_month">ماه قبل</string>
+    <string name="calendar_next_month">ماه بعد</string>
+    <string name="calendar_today_button">امروز</string>
+    <string name="calendar_selected_day_tasks">وظایفِ %1$s</string>
+    <string name="calendar_no_tasks_for_day">هیچ وظیفه‌ای برای این تاریخ ثبت نشده است.</string>
+    <string name="calendar_legend_active">در انتظار / در جریان</string>
+    <string name="calendar_legend_completed">انجام‌شده</string>
+    <string name="calendar_legend_overdue">معوقه</string>
+
+    <!-- Statistics Screen -->
+    <string name="statistics_screen_title">آمار و بهره‌وری</string>
+    <string name="stats_period_daily">روزانه (۷ روز)</string>
+    <string name="stats_period_weekly">هفتگی (۴ هفته)</string>
+    <string name="stats_period_monthly">ماهانه (۶ ماه)</string>
+    <string name="stats_chart_title">مقایسه وظایف انجام‌شده و ایجادشده</string>
+    <string name="stats_priority_distribution">توزیع بر اساس اولویت</string>
+    <string name="stats_category_distribution">توزیع بر اساس دسته‌بندی</string>
+    <string name="stats_empty_note">برای مشاهده نمودارهای بهره‌وری، چند وظیفه ایجاد و تکمیل کنید.</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">تنظیمات و شخصی‌سازی</string>
+    <string name="settings_section_appearance">ظاهر و زبان برنامه</string>
+    <string name="settings_theme_label">پوسته نمایشی</string>
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">حالت روشن</string>
+    <string name="theme_dark">حالت تیره</string>
+    <string name="settings_language_label">زبان برنامه</string>
+    <string name="lang_english">English (انگلیسی)</string>
+    <string name="lang_persian">فارسی</string>
+    <string name="settings_calendar_label">سیستم تقویم</string>
+    <string name="calendar_mode_auto">خودکار (متناسب با زبان)</string>
+    <string name="calendar_mode_gregorian">میلادی (Gregorian)</string>
+    <string name="calendar_mode_jalali">هجری شمسی (جلالی)</string>
+
+    <string name="settings_section_defaults">تنظیمات پیش‌فرض وظایف و یادآورها</string>
+    <string name="settings_notifications_toggle">فعال‌سازی اعلان‌های یادآور وظایف</string>
+    <string name="settings_permission_status_granted">دسترسی اعلان‌ها: فعال</string>
+    <string name="settings_permission_status_denied">مجوز ارسال اعلان غیرفعال است. برای دریافت به‌موقع یادآورها، مجوز اعلان را فعال کنید.</string>
+    <string name="settings_request_permission_btn">اعطای مجوز اعلان</string>
+    <string name="settings_default_priority_label">اولویت پیش‌فرض وظایف</string>
+    <string name="settings_default_reminder_label">زمان پیش‌فرض یادآوری</string>
+    <string name="settings_start_of_week_label">اولین روز هفته</string>
+    <string name="week_start_saturday">شنبه</string>
+    <string name="week_start_sunday">یک‌شنبه</string>
+    <string name="week_start_monday">دوشنبه</string>
+    <string name="settings_time_format_24h">نمایش ساعت به‌صورت ۲۴ ساعته</string>
+    <string name="settings_manage_categories_btn">مدیریت دسته‌بندی‌های سفارشی</string>
+
+    <string name="settings_section_backup">پشتیبان‌گیری، بازیابی و امنیت داده‌ها</string>
+    <string name="settings_backup_explanation">پشتیبان‌گیری خودکار ابری برای حفظ حریم خصوصی غیرفعال است. می‌توانید با گزینه‌های زیر فایل پشتیبان رمزنگاری‌شده (AES-256-GCM) یا JSON تهیه و بازیابی کنید.</string>
+    <string name="settings_export_btn">خروجی گرفتن از داده‌ها</string>
+    <string name="settings_import_btn">بازیابی فایل پشتیبان</string>
+    <string name="settings_delete_all_btn">حذف کامل داده‌های محلی</string>
+
+    <string name="settings_section_about">حریم خصوصی و درباره برنامه</string>
+    <string name="settings_privacy_btn">سیاست حفظ حریم خصوصی و امنیت</string>
+    <string name="settings_version_format">نسخه %1$s • ۱۰۰٪ آفلاین</string>
+    <string name="about_developer_credit">Developed by Mohammad and Sam</string>
+    <string name="about_description">برنامه‌ای آفلاین برای مدیریت وظایف با حفظ حریم خصوصی.</string>
+
+    <!-- Category Manager Dialog -->
+    <string name="cat_manager_title">مدیریت دسته‌بندی‌ها</string>
+    <string name="cat_manager_new_hint">نام دسته‌بندی سفارشی جدید</string>
+    <string name="cat_manager_add_btn">افزودن دسته‌بندی</string>
+    <string name="cat_manager_builtin_badge">پیش‌فرض</string>
+    <string name="cat_manager_deleted_msg">دسته‌بندی سفارشی حذف شد و وظایف آن به دسته «سایر» منتقل گردید.</string>
+
+    <!-- Backup & Wipe Dialogs -->
+    <string name="backup_export_dialog_title">خروجی گرفتن از فایل پشتیبان</string>
+    <string name="backup_export_warning">برای رمزگذاری کارها، دسته‌ها و برچسب‌ها، عبارت عبوری با حداقل ۱۲ نویسه وارد کنید و آن را برای بازیابی نگه دارید.</string>
+    <string name="backup_passphrase_hint">عبارت عبور پشتیبان</string>
+    <string name="backup_import_dialog_title">بازیابی فایل پشتیبان</string>
+    <string name="backup_import_warning">برای فایل رمزدار، عبارت عبور اصلی را وارد کنید. برای فایل JSON خوانا این فیلد را خالی بگذارید.</string>
+    <string name="backup_replace_existing_checkbox">جایگزینی کامل داده‌های فعلی پیش از بازیابی</string>
+    <string name="backup_export_success">فایل پشتیبان با موفقیت ذخیره شد.</string>
+    <string name="backup_import_success">تعداد %1$d وظیفه با موفقیت بازیابی شد.</string>
+    <string name="backup_error_message">عملیات پشتیبان‌گیری ناموفق بود: ساختار فایل نامعتبر است یا عبارت عبور نادرست است.</string>
+
+    <string name="wipe_dialog_title">حذف کامل داده‌های محلی؟</string>
+    <string name="wipe_dialog_message">این کار تمامی وظایف، دسته‌بندی‌های سفارشی، برچسب‌ها و یادآورهای ذخیره‌شده روی دستگاه را برای همیشه پاک می‌کند و قابل بازگشت نیست.</string>
+    <string name="wipe_success_message">تمامی داده‌های محلی برنامه پاک‌سازی شد.</string>
+
+    <string name="privacy_dialog_title">اطلاعات حریم خصوصی و امنیت</string>
+    <string name="privacy_dialog_body">ROVELIA به‌صورت ۱۰۰٪ آفلاین کار می‌کند.\n\n• ذخیره‌سازی محلی: تمام وظایف، دسته‌بندی‌ها، برچسب‌ها و یادآورها صرفاً در حافظه داخلی خصوصی برنامه (SQLite) نگهداری می‌شوند.\n• بدون ردیابی: هیچ دسترسی اینترنتی، کتابخانه تبلیغاتی یا ردیاب تحلیلی در برنامه وجود ندارد.\n• امنیت پشتیبان‌گیری: پشتیبان‌گیری خودکار ابری غیرفعال است و فایل‌های پشتیبان دستی از رمزنگاری احراز هویت‌شده AES-256-GCM پشتیبانی می‌کنند.\n• مجوزها: یادآورها از مجوز اعلان و زمان‌بندی هشدار استفاده می‌کنند؛ کتابخانه‌های AndroidX مجوزهای کار پس‌زمینه و وضعیت شبکه را نیز اضافه می‌کنند.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">یادآور وظایف</string>
+    <string name="notif_channel_desc">هشدارهای زمان‌بندی‌شده برای مهلت انجام وظایف</string>
+    <string name="notif_task_due_prefix">مهلت: %1$s</string>
+    <string name="notif_task_reminder_body_generic">یادآور وظیفه زمان‌بندی‌شده</string>
+    <string name="notif_action_open">باز کردن وظیفه</string>
+    <string name="notif_action_complete">علامت‌گذاری به‌عنوان انجام‌شده</string>
+    <string name="plain_export">خروجی JSON خوانا (هرکس فایل را داشته باشد می‌تواند آن را بخواند)</string>
+    <string name="backup_min_length">حداقل ۱۲ نویسه وارد کنید.</string>
+    <string name="show_titles">نمایش عنوان کار در اعلان‌های یادآوری جدید</string>
+    <string name="private_reminder">یادآور ROVELIA</string>
+    <string name="reduce_motion">کاهش حرکت در صفحهٔ امروز</string>
+    <string name="repeat_label">تکرار</string>
+    <string name="repeat_once">فقط یک‌بار</string>
+    <string name="repeat_daily">هر روز · ۷ نوبت</string>
+    <string name="repeat_weekly">هر هفته · ۴ نوبت</string>
+    <string name="repeat_date">تاریخ اولین نوبت را انتخاب کنید.</string>
+    <string name="save_failed">ذخیره انجام نشد. دوباره تلاش کنید.</string>
+    <string name="agenda_empty">برای این روز کاری ثبت نشده است.</string>
+    <string name="day_agenda">برنامهٔ روز</string>
+    <string name="aurora_today">امروز</string>
+    <string name="week_back">هفتهٔ قبل</string>
+    <string name="week_next">هفتهٔ بعد</string>
+    <string name="move_tomorrow">انتقال به فردا</string>
+    <string name="moved_to_tomorrow">به فردا منتقل شد</string>
+    <string name="next_up">کار بعدی</string>
+    <string name="aurora_all_day">تمام‌روز</string>
+    <string name="current_day">امروز · %1$s</string>
+    <string name="lang_chinese">简体中文 (چینی)</string>
+    <string name="settings_dynamic_color">رنگ‌ها از والپیپر گوشی (اندروید ۱۲ به بالا)</string>
+    <string name="notif_action_snooze">۱۰ دقیقه بعد</string>
+
+    <!-- Widget and Quick Settings tile -->
+    <string name="widget_name">کارهای امروز</string>
+    <string name="widget_description">کارهای باقی‌مانده‌ی امروز در یک نگاه</string>
+    <string name="widget_empty">برای امروز کاری باقی نمانده 🎉</string>
+    <string name="widget_count">%1$d کار باقی‌مانده</string>
+    <string name="widget_add">کار جدید</string>
+    <string name="tile_label">کار جدید</string>
+</resources>

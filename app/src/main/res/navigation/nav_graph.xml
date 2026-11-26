@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.smarttask.presentation.dashboard.DashboardFragment"
+        android:label="@string/nav_home" />
+
+    <fragment
+        android:id="@+id/tasksFragment"
+        android:name="com.smarttask.presentation.tasks.TasksFragment"
+        android:label="@string/nav_tasks" />
+
+    <fragment
+        android:id="@+id/calendarFragment"
+        android:name="com.smarttask.presentation.calendar.CalendarFragment"
+        android:label="@string/nav_calendar" />
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.smarttask.presentation.statistics.StatisticsFragment"
+        android:label="@string/nav_statistics" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.smarttask.presentation.settings.SettingsFragment"
+        android:label="@string/nav_settings" />
+
+</navigation>

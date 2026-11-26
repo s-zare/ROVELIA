@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROVELIA</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">今天</string>
+    <string name="nav_tasks">任务</string>
+    <string name="nav_calendar">日历</string>
+    <string name="nav_statistics">统计</string>
+    <string name="nav_settings">设置</string>
+    <string name="cd_bottom_navigation">主导航</string>
+    <string name="cd_fab_create_task">新建任务</string>
+
+    <!-- Dashboard -->
+    <string name="greeting_morning">早上好</string>
+    <string name="greeting_afternoon">下午好</string>
+    <string name="greeting_evening">晚上好</string>
+    <string name="dashboard_subtitle">离线规划、安排和追踪每天的任务。</string>
+    <string name="dashboard_progress_label">完成率</string>
+    <string name="dashboard_metric_total">全部</string>
+    <string name="dashboard_metric_completed">已完成</string>
+    <string name="dashboard_metric_pending">待办</string>
+    <string name="dashboard_metric_overdue">已逾期</string>
+    <string name="dashboard_section_today">今日任务</string>
+    <string name="dashboard_section_upcoming">即将到期</string>
+    <string name="dashboard_section_high_priority">高优先级与紧急</string>
+    <string name="dashboard_empty_title">还没有任务</string>
+    <string name="dashboard_empty_subtitle">点一下 + 按钮，创建第一个任务，设置截止时间或提醒。</string>
+    <string name="dashboard_view_all">查看全部</string>
+
+    <!-- Priorities -->
+    <string name="priority_low">低</string>
+    <string name="priority_medium">中</string>
+    <string name="priority_high">高</string>
+    <string name="priority_urgent">紧急</string>
+    <string name="priority_all">全部优先级</string>
+
+    <!-- Statuses -->
+    <string name="status_pending">待办</string>
+    <string name="status_in_progress">进行中</string>
+    <string name="status_completed">已完成</string>
+    <string name="status_overdue">已逾期</string>
+    <string name="status_all">全部状态</string>
+    <string name="status_due_today">今天到期</string>
+
+    <!-- Built-in Categories -->
+    <string name="cat_personal">个人</string>
+    <string name="cat_education">学习</string>
+    <string name="cat_work">工作</string>
+    <string name="cat_health">健康</string>
+    <string name="cat_shopping">购物</string>
+    <string name="cat_other">其他</string>
+    <string name="cat_all">全部分类</string>
+
+    <!-- Tasks -->
+    <string name="tasks_screen_title">任务</string>
+    <string name="tasks_search_hint">搜索标题、描述或 #标签…</string>
+    <string name="tasks_clear_filters">清除筛选</string>
+    <string name="tasks_sort_label">排序</string>
+    <string name="sort_priority">优先级（从高到低）</string>
+    <string name="sort_due_date">截止时间（从早到晚）</string>
+    <string name="sort_created_date">创建时间（最新在前）</string>
+    <string name="sort_alphabetical">按名称（A–Z）</string>
+    <string name="tasks_empty_filtered_title">没有符合条件的任务</string>
+    <string name="tasks_empty_filtered_subtitle">换个关键词试试，或者清除筛选条件。</string>
+    <string name="task_completed_snackbar">任务已完成</string>
+    <string name="task_reopened_snackbar">任务已重新打开</string>
+    <string name="task_deleted_snackbar">任务已删除</string>
+    <string name="task_saved_snackbar">任务已保存</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_delete">删除</string>
+    <string name="action_cancel">取消</string>
+    <string name="action_save">保存</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_close">关闭</string>
+
+    <!-- Delete Task Confirmation -->
+    <string name="dialog_delete_task_title">删除任务？</string>
+    <string name="dialog_delete_task_message">确定要永久删除“%1$s”吗？这个任务的提醒也会一起取消。</string>
+
+    <!-- Task Editor Dialog -->
+    <string name="editor_title_create">新建任务</string>
+    <string name="editor_title_edit">编辑任务</string>
+    <string name="editor_field_title">任务标题 *</string>
+    <string name="editor_field_description">详细描述（选填）</string>
+    <string name="editor_field_category">分类</string>
+    <string name="editor_field_priority">优先级</string>
+    <string name="editor_field_status">状态</string>
+    <string name="editor_field_tags">标签（用逗号分隔，例如：考试, 项目）</string>
+    <string name="editor_deadline_section">截止时间与日程</string>
+    <string name="date_picker_year">年</string>
+    <string name="date_picker_month">月</string>
+    <string name="date_picker_day">日</string>
+    <string name="editor_pick_date">选择日期</string>
+    <string name="editor_pick_time">选择时间</string>
+    <string name="editor_clear_deadline">清除截止时间</string>
+    <string name="editor_all_day_label">全天任务（不指定具体时间）</string>
+    <string name="editor_no_deadline_set">未设置截止时间</string>
+    <string name="editor_reminder_enable">开启提醒通知</string>
+    <string name="editor_reminder_offset_label">提醒时间</string>
+    <string name="reminder_at_deadline">到期时</string>
+    <string name="reminder_15_min">提前 15 分钟</string>
+    <string name="reminder_1_hour">提前 1 小时</string>
+    <string name="reminder_1_day">提前 1 天</string>
+
+    <!-- Validation Errors -->
+    <string name="error_empty_title">请输入任务标题。</string>
+    <string name="error_title_too_long">任务标题不能超过 150 个字符。</string>
+    <string name="error_desc_too_long">描述不能超过 4000 个字符。</string>
+    <string name="error_invalid_deadline">请选择有效的截止日期和时间。</string>
+    <string name="error_reminder_needs_deadline">开启提醒前，请先设置截止日期。</string>
+    <string name="error_empty_category">请输入分类名称。</string>
+    <string name="error_category_too_long">分类名称不能超过 50 个字符。</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_screen_title">日历与日程</string>
+    <string name="calendar_prev_month">上个月</string>
+    <string name="calendar_next_month">下个月</string>
+    <string name="calendar_today_button">今天</string>
+    <string name="calendar_selected_day_tasks">%1$s 的任务</string>
+    <string name="calendar_no_tasks_for_day">这一天没有安排任务。</string>
+    <string name="calendar_legend_active">待办 / 进行中</string>
+    <string name="calendar_legend_completed">已完成</string>
+    <string name="calendar_legend_overdue">已逾期</string>
+
+    <!-- Statistics Screen -->
+    <string name="statistics_screen_title">效率与统计</string>
+    <string name="stats_period_daily">按天（7 天）</string>
+    <string name="stats_period_weekly">按周（4 周）</string>
+    <string name="stats_period_monthly">按月（6 个月）</string>
+    <string name="stats_chart_title">完成数与新建数</string>
+    <string name="stats_priority_distribution">优先级分布</string>
+    <string name="stats_category_distribution">分类分布</string>
+    <string name="stats_empty_note">创建并完成一些任务后，这里会显示你的效率趋势。</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_screen_title">设置与个性化</string>
+    <string name="settings_section_appearance">外观与语言</string>
+    <string name="settings_theme_label">主题</string>
+    <string name="theme_system">跟随系统</string>
+    <string name="theme_light">浅色</string>
+    <string name="theme_dark">深色</string>
+    <string name="settings_language_label">应用语言</string>
+    <string name="lang_english">English</string>
+    <string name="lang_persian">فارسی（波斯语）</string>
+    <string name="lang_chinese">简体中文</string>
+    <string name="settings_calendar_label">历法</string>
+    <string name="calendar_mode_auto">自动（跟随语言）</string>
+    <string name="calendar_mode_gregorian">公历</string>
+    <string name="calendar_mode_jalali">伊朗太阳历（Jalali）</string>
+    <string name="settings_section_defaults">任务与提醒偏好</string>
+    <string name="settings_notifications_toggle">开启任务提醒通知</string>
+    <string name="settings_permission_status_granted">通知权限：已授予</string>
+    <string name="settings_permission_status_denied">通知权限已关闭。需要通知权限才能按时提醒你。</string>
+    <string name="settings_request_permission_btn">授予通知权限</string>
+    <string name="settings_default_priority_label">默认优先级</string>
+    <string name="settings_default_reminder_label">默认提醒时间</string>
+    <string name="settings_start_of_week_label">每周第一天</string>
+    <string name="week_start_saturday">周六</string>
+    <string name="week_start_sunday">周日</string>
+    <string name="week_start_monday">周一</string>
+    <string name="settings_time_format_24h">使用 24 小时制</string>
+    <string name="settings_manage_categories_btn">管理自定义分类</string>
+    <string name="settings_dynamic_color">跟随壁纸配色（Android 12 及以上）</string>
+
+    <string name="settings_section_backup">备份、恢复与数据安全</string>
+    <string name="settings_backup_explanation">为了保护隐私，自动云备份已关闭。你可以在下方手动导出或导入备份，支持 AES-256-GCM 加密或 JSON 格式，文件完全由你保管。</string>
+    <string name="settings_export_btn">导出备份</string>
+    <string name="settings_import_btn">导入备份</string>
+    <string name="settings_delete_all_btn">删除所有本地数据</string>
+
+    <string name="settings_section_about">隐私与关于</string>
+    <string name="settings_privacy_btn">隐私与安全说明</string>
+    <string name="settings_version_format">版本 %1$s • 完全离线</string>
+    <string name="about_description">一款注重隐私的离线任务管理应用。</string>
+    <string name="about_developer_credit">由 Mohammad 和 Sam 开发</string>
+
+    <!-- Category Manager Dialog -->
+    <string name="cat_manager_title">管理分类</string>
+    <string name="cat_manager_new_hint">新分类名称</string>
+    <string name="cat_manager_add_btn">添加分类</string>
+    <string name="cat_manager_builtin_badge">内置</string>
+    <string name="cat_manager_deleted_msg">分类已删除，相关任务已移到“其他”。</string>
+
+    <!-- Backup & Wipe Dialogs -->
+    <string name="backup_export_dialog_title">导出任务备份</string>
+    <string name="backup_export_warning">用至少 12 个字符的密码加密你的任务、分类和标签。请记好密码，恢复时需要用到。</string>
+    <string name="backup_passphrase_hint">备份密码</string>
+    <string name="backup_import_dialog_title">导入任务备份</string>
+    <string name="backup_import_warning">加密文件请输入当初设置的密码；如果是可读的 JSON 文件，留空即可。</string>
+    <string name="backup_replace_existing_checkbox">导入前清空现有的所有任务</string>
+    <string name="backup_export_success">备份导出成功。</string>
+    <string name="backup_import_success">成功导入 %1$d 个任务。</string>
+    <string name="backup_error_message">备份操作失败：文件格式不对、密码错误，或者文件已损坏。</string>
+
+    <string name="wipe_dialog_title">删除所有本地数据？</string>
+    <string name="wipe_dialog_message">这会永久删除设备上的所有任务、自定义分类、标签和已安排的提醒，且无法恢复。</string>
+    <string name="wipe_success_message">所有本地数据已删除。</string>
+
+    <string name="privacy_dialog_title">隐私与安全</string>
+    <string name="privacy_dialog_body">ROVELIA 完全离线运行。\n\n• 本地存储：所有任务、分类、标签和提醒都保存在应用私有的 SQLite 数据库中。\n• 不追踪：没有网络权限，也没有统计分析或广告 SDK。\n• 备份安全：自动云备份已关闭。手动备份可以用密码加密（PBKDF2-HMAC-SHA256 + AES-256-GCM）。\n• 权限：提醒功能需要通知和闹钟权限；AndroidX 还会附带后台任务和网络状态权限。</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">任务提醒</string>
+    <string name="notif_channel_desc">任务截止前的及时提醒</string>
+    <string name="notif_task_due_prefix">截止：%1$s</string>
+    <string name="notif_task_reminder_body_generic">你有一个任务提醒</string>
+    <string name="notif_action_open">打开任务</string>
+    <string name="notif_action_complete">标记完成</string>
+    <string name="notif_action_snooze">10 分钟后提醒</string>
+    <string name="plain_export">导出可读的 JSON（任何拿到文件的人都能看到内容）</string>
+    <string name="backup_min_length">至少需要 12 个字符。</string>
+    <string name="show_titles">在新的提醒通知中显示任务标题</string>
+    <string name="private_reminder">ROVELIA 提醒</string>
+    <string name="reduce_motion">减少“今天”页面的动画</string>
+    <string name="repeat_label">重复</string>
+    <string name="repeat_once">不重复</string>
+    <string name="repeat_daily">每天 · 共 7 次</string>
+    <string name="repeat_weekly">每周 · 共 4 次</string>
+    <string name="repeat_date">请选择这组任务的第一天。</string>
+    <string name="save_failed">保存失败，请再试一次。</string>
+    <string name="agenda_empty">这一天没有安排任务。</string>
+    <string name="day_agenda">你的日程</string>
+    <string name="aurora_today">今天</string>
+    <string name="week_back">上一周</string>
+    <string name="week_next">下一周</string>
+    <string name="move_tomorrow">移到明天</string>
+    <string name="moved_to_tomorrow">已移到明天</string>
+    <string name="next_up">接下来</string>
+    <string name="aurora_all_day">全天</string>
+    <string name="current_day">今天 · %1$s</string>
+
+    <!-- Widget & Quick Settings tile -->
+    <string name="widget_name">今日任务</string>
+    <string name="widget_description">一眼看清今天还有哪些事</string>
+    <string name="widget_empty">今天的任务都清空了 🎉</string>
+    <string name="widget_count">今天还剩 %1$d 项</string>
+    <string name="widget_add">新建任务</string>
+    <string name="tile_label">新任务</string>
+</resources>
